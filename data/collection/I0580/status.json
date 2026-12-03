@@ -2,9 +2,9 @@
   "id": "I0580",
   "name": "HACCP 적용업소 지정 현황",
   "status": "complete",
-  "count": 26132,
+  "count": 26129,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0580",
-  "attemptedAt": "2026-12-02T15:28:43+00:00",
+  "attemptedAt": "2026-12-03T20:06:24+00:00",
   "sourceFields": [
     "ASGN_CANCL_DT",
     "BSSH_NM",
@@ -20,38 +20,37 @@
     "PRSDNT_NM",
     "SITE_ADDR"
   ],
-  "sourceTotal": 26132,
-  "apiTotal": 26133,
+  "sourceTotal": 26129,
+  "apiTotal": 26129,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Wed, 02 Dec 2026 15:11:15 GMT",
-  "bulkBytes": 872574,
-  "originalSha256": "48f156b31a372e5aa9d79c424abfc62cf3e9a4872304872e1d0eeed9c688b0b5",
+  "sourceLastModified": "Thu, 03 Dec 2026 15:10:43 GMT",
+  "bulkBytes": 872553,
+  "originalSha256": "9f9e4e86c47cbc9ffc549ab706bbf342997a238befe6486541f89bf50f72defe",
   "originalFile": "source-original.gz",
-  "bulkPrefixHex": "1f8b0800000000000000dcbd5f6f2357",
+  "bulkPrefixHex": "1f8b0800000000000000e4bddd6f1c57",
   "method": "official-bulk-file",
-  "countNote": "공식 전체파일 26,132행 / 실시간 API 26,133건으로 건수가 다릅니다. 전체파일 기준 수집.",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-02T15:29:10+00:00",
-  "uniqueRecords": 26132,
+  "fetchedAt": "2026-12-03T20:06:40+00:00",
+  "uniqueRecords": 26129,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 10000,
-      "bytes": 376866,
-      "sha256": "b2e8701f1f0ec5647470bddd99a8884849cfa0a14bf17877557653a6bd26d7f3"
+      "bytes": 376882,
+      "sha256": "b54f09a22ca69ccd3a239b51d9b1732525cff4c0a71814e4a45c4151969fdd0b"
     },
     {
       "path": "records-0001.jsonl.gz",
       "count": 10000,
-      "bytes": 399205,
-      "sha256": "d034818b696d21db5a634d71e1ff61a6953e1efe7d731dcc9650a867d8fea913"
+      "bytes": 399018,
+      "sha256": "20f4a057e401a60db3dcdcfee2fd79562385b57b6b1807fa24521a5158b15b00"
     },
     {
       "path": "records-0002.jsonl.gz",
-      "count": 6132,
-      "bytes": 244825,
-      "sha256": "16f696b0642200c79e25d91951744f7c921ac7e76c49b03fad39c47d9060db66"
+      "count": 6129,
+      "bytes": 244237,
+      "sha256": "46b5beeafe9a4ef7965b1d886cb2147d601f0f44e3462f9bbeb0097aacc50276"
     }
   ],
-  "bytes": 1020896
+  "bytes": 1020137
 }
