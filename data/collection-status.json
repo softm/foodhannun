@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T16:53:12+00:00",
-  "totalCollectedRecords": 2891190,
+  "generatedAt": "2026-12-03T11:34:41+00:00",
+  "totalCollectedRecords": 2891196,
   "completeDatasets": 11,
   "nutritionRecords": 354551,
   "datasets": [
@@ -3103,9 +3103,9 @@
       "id": "I0490",
       "name": "회수·판매중지 정보",
       "status": "complete",
-      "count": 390,
+      "count": 396,
       "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-      "attemptedAt": "2026-12-02T09:00:34+00:00",
+      "attemptedAt": "2026-12-03T11:34:06+00:00",
       "sourceFields": [
         "ADDR",
         "BRCDNO",
@@ -3127,21 +3127,21 @@
         "RTRVL_GRDCD_NM",
         "TELNO"
       ],
-      "sourceTotal": 390,
-      "apiTotal": 390,
+      "sourceTotal": 396,
+      "apiTotal": 396,
       "method": "official-paginated-full",
       "countBasis": "api-row-count",
-      "fetchedAt": "2026-12-02T09:00:38+00:00",
-      "uniqueRecords": 390,
+      "fetchedAt": "2026-12-03T11:34:11+00:00",
+      "uniqueRecords": 396,
       "chunks": [
         {
           "path": "records-0000.jsonl.gz",
-          "count": 390,
-          "bytes": 48851,
-          "sha256": "646d48ac54ccc510bad725ba338e5828f6120d410e2621d03f1100849dcf9098"
+          "count": 396,
+          "bytes": 49545,
+          "sha256": "890c9e5307d42167d7f85570e9eb57d2c373f26f3d730ae2a2d2b87ec78e7dbf"
         }
       ],
-      "bytes": 48851
+      "bytes": 49545
     },
     {
       "id": "I0580",
@@ -4082,9 +4082,9 @@
     "linksPath": "data/food-links.json.gz"
   },
   "officialSourceIntegration": {
-    "sourceRecords": 2535483,
-    "indexedRecords": 2535483,
-    "lookupPointers": 2935418
+    "sourceRecords": 2535489,
+    "indexedRecords": 2535489,
+    "lookupPointers": 2935428
   },
   "automation": {
     "timeZone": "Asia/Seoul",
@@ -4151,17 +4151,17 @@
       "recalls": {
         "mode": "recalls",
         "status": "success",
-        "startedAt": "2026-12-02T09:00:34+00:00",
-        "completedAt": "2026-12-02T09:01:04+00:00",
+        "startedAt": "2026-12-03T11:34:06+00:00",
+        "completedAt": "2026-12-03T11:34:41+00:00",
         "services": [
           "I0490"
         ],
         "failedServices": [],
         "bulkFallbackServices": [],
         "error": null,
-        "runId": "46846436946",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/46846436946",
-        "lastSuccessAt": "2026-12-02T09:01:04+00:00"
+        "runId": "47096903649",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/47096903649",
+        "lastSuccessAt": "2026-12-03T11:34:41+00:00"
       },
       "daily": {
         "mode": "daily",
