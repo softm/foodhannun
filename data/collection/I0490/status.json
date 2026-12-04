@@ -2,9 +2,9 @@
   "id": "I0490",
   "name": "회수·판매중지 정보",
   "status": "complete",
-  "count": 396,
+  "count": 395,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-  "attemptedAt": "2026-12-03T11:34:06+00:00",
+  "attemptedAt": "2026-12-04T07:57:04+00:00",
   "sourceFields": [
     "ADDR",
     "BRCDNO",
@@ -26,19 +26,28 @@
     "RTRVL_GRDCD_NM",
     "TELNO"
   ],
-  "sourceTotal": 396,
-  "apiTotal": 396,
-  "method": "official-paginated-full",
-  "countBasis": "api-row-count",
-  "fetchedAt": "2026-12-03T11:34:11+00:00",
-  "uniqueRecords": 396,
+  "sourceTotal": 395,
+  "apiTotal": 395,
+  "bulkContentType": "application/gzip",
+  "sourceLastModified": "Thu, 03 Dec 2026 15:10:39 GMT",
+  "bulkBytes": 45937,
+  "originalSha256": "ce67013a93b60ccdffa6252fa13ba888be22ba9cda53a2b8a29f8dc973b4e6c0",
+  "originalFile": "source-original.gz",
+  "bulkPrefixHex": "1f8b0800000000000000ecbd6d6f5b57",
+  "method": "official-bulk-file",
+  "countBasis": "official-file-row-count",
+  "fetchedAt": "2026-12-04T07:57:12+00:00",
+  "uniqueRecords": 395,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
-      "count": 396,
-      "bytes": 49545,
-      "sha256": "890c9e5307d42167d7f85570e9eb57d2c373f26f3d730ae2a2d2b87ec78e7dbf"
+      "count": 395,
+      "bytes": 49389,
+      "sha256": "4d5137a5203deca683b2f06097da62da010ff188726e753abb9ede0b3d6f0125"
     }
   ],
-  "bytes": 49545
+  "bytes": 49389,
+  "apiPageAttemptStatus": "failed",
+  "apiPageAttemptReason": "원본 395건 / 수집 396건 불일치",
+  "freshnessNote": "실시간 API 전체 건수 대조 실패로 공식 전체파일 기준 조회. 원본 395건 / 수집 396건 불일치"
 }
