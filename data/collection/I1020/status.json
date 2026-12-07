@@ -2,9 +2,9 @@
   "id": "I1020",
   "name": "식품원재료 정보",
   "status": "complete",
-  "count": 24895,
+  "count": 24899,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I1020",
-  "attemptedAt": "2026-11-30T01:44:43+00:00",
+  "attemptedAt": "2026-12-07T01:38:54+00:00",
   "sourceFields": [
     "ENG_NM",
     "LCLAS_NM",
@@ -17,37 +17,37 @@
     "USE_CND_NM",
     "USE_CND_STDR_CN"
   ],
-  "sourceTotal": 24895,
-  "apiTotal": 24895,
+  "sourceTotal": 24899,
+  "apiTotal": 24899,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Sun, 29 Nov 2026 15:18:38 GMT",
-  "bulkBytes": 607468,
-  "originalSha256": "43fec7fd43e5081a643072b5017c3c22c6240e5a8f8ebbf78027963d71ac13fc",
+  "sourceLastModified": "Sun, 06 Dec 2026 15:14:07 GMT",
+  "bulkBytes": 607538,
+  "originalSha256": "446e1d837dd6d37a8e19266cb0cdf8daa50a3696102294c81323cea705be0f6c",
   "originalFile": "source-original.gz",
   "bulkPrefixHex": "1f8b0800000000000000ecbd6b6f1c47",
   "method": "official-bulk-file",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-11-30T01:44:58+00:00",
-  "uniqueRecords": 24895,
+  "fetchedAt": "2026-12-07T01:39:09+00:00",
+  "uniqueRecords": 24899,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 10000,
-      "bytes": 252533,
-      "sha256": "845c91dd4d6d00d28331605402fc021d23645778fc7dc4c6f15e5cebf1fa3225"
+      "bytes": 252464,
+      "sha256": "23916445f89301773fa312d2cfdb8175b7dbbef634452b0abca8b5fa9b20b80b"
     },
     {
       "path": "records-0001.jsonl.gz",
       "count": 10000,
-      "bytes": 360399,
-      "sha256": "9ed2b57dcf1f12057296a3126ccdde52f0be322d689f0f54ef7b6befd03c82a3"
+      "bytes": 360527,
+      "sha256": "b1efae963c4fb419ad1b74517ab51a8b682641ea3a940156901f876cc4bd5560"
     },
     {
       "path": "records-0002.jsonl.gz",
-      "count": 4895,
-      "bytes": 58968,
-      "sha256": "d5604d2027e7cef2430de9a84b941dcbf2b30bc0feb602d9e0e93797056123cc"
+      "count": 4899,
+      "bytes": 59000,
+      "sha256": "6a42199aa6450f57488f9676f2a95aff4af0c7851fb81b828c1f0a19117ea574"
     }
   ],
-  "bytes": 671900
+  "bytes": 671991
 }
