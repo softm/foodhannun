@@ -2,9 +2,9 @@
   "id": "I0580",
   "name": "HACCP 적용업소 지정 현황",
   "status": "complete",
-  "count": 26139,
+  "count": 26150,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0580",
-  "attemptedAt": "2026-12-09T04:01:38+00:00",
+  "attemptedAt": "2026-12-10T08:04:14+00:00",
   "sourceFields": [
     "ASGN_CANCL_DT",
     "BSSH_NM",
@@ -20,38 +20,38 @@
     "PRSDNT_NM",
     "SITE_ADDR"
   ],
-  "sourceTotal": 26139,
-  "apiTotal": 26151,
+  "sourceTotal": 26150,
+  "apiTotal": 26161,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Tue, 08 Dec 2026 15:13:09 GMT",
-  "bulkBytes": 872994,
-  "originalSha256": "bac3e352f03e01079e2cf19529723122691535fd2c6016b25428bce6ed15a6e3",
+  "sourceLastModified": "Wed, 09 Dec 2026 15:14:40 GMT",
+  "bulkBytes": 873616,
+  "originalSha256": "e4d70c2646051fba383c379aafaf8e7b48f6c08ac087494c6b43dadd46cb2847",
   "originalFile": "source-original.gz",
-  "bulkPrefixHex": "1f8b0800000000000000dcbddd6f1b59",
+  "bulkPrefixHex": "1f8b0800000000000000ecbd5f6f1c59",
   "method": "official-bulk-file",
-  "countNote": "공식 전체파일 26,139행 / 실시간 API 26,151건으로 건수가 다릅니다. 전체파일 기준 수집.",
+  "countNote": "공식 전체파일 26,150행 / 실시간 API 26,161건으로 건수가 다릅니다. 전체파일 기준 수집.",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-09T04:01:57+00:00",
-  "uniqueRecords": 26139,
+  "fetchedAt": "2026-12-10T08:04:33+00:00",
+  "uniqueRecords": 26150,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 10000,
-      "bytes": 377767,
-      "sha256": "a516dd75ce2958c0a8050b4eebb36cbb9abdff97a6e3fcaad7a49309a935f1e4"
+      "bytes": 377720,
+      "sha256": "921fb89a9122b3fe57d9993e978711ddac95ee01e31713f7ace6277202d02f6f"
     },
     {
       "path": "records-0001.jsonl.gz",
       "count": 10000,
-      "bytes": 398478,
-      "sha256": "266dd0aa0666d681d2a1f94308644e2310bde7f4e5d2cc931d941a8be0b24fd6"
+      "bytes": 398111,
+      "sha256": "e383eee341fb000c4495cb9eac81147267815190a861c330e439d7e125ccbf89"
     },
     {
       "path": "records-0002.jsonl.gz",
-      "count": 6139,
-      "bytes": 245419,
-      "sha256": "41a37350e3e193bd253cca347aa2dfe621b8413a58f8416f100cbd35db5739a9"
+      "count": 6150,
+      "bytes": 246421,
+      "sha256": "f53028113e97e38cff0bac339691071611ea75b18bf88d9d5a64f914fcfd23a7"
     }
   ],
-  "bytes": 1021664
+  "bytes": 1022252
 }
