@@ -2,9 +2,9 @@
   "id": "I0490",
   "name": "회수·판매중지 정보",
   "status": "complete",
-  "count": 399,
+  "count": 398,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-  "attemptedAt": "2026-12-14T05:06:18+00:00",
+  "attemptedAt": "2026-12-14T22:37:28+00:00",
   "sourceFields": [
     "ADDR",
     "BRCDNO",
@@ -26,19 +26,19 @@
     "RTRVL_GRDCD_NM",
     "TELNO"
   ],
-  "sourceTotal": 399,
-  "apiTotal": 399,
+  "sourceTotal": 398,
+  "apiTotal": 398,
   "method": "official-paginated-full",
   "countBasis": "api-row-count",
-  "fetchedAt": "2026-12-14T05:06:21+00:00",
-  "uniqueRecords": 399,
+  "fetchedAt": "2026-12-14T22:37:32+00:00",
+  "uniqueRecords": 398,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
-      "count": 399,
-      "bytes": 50262,
-      "sha256": "7c809be3557b3c2a320c72965c75fc6d4342294fa1cbaa3407d99e9928559fdb"
+      "count": 398,
+      "bytes": 50124,
+      "sha256": "4cf3a3b098e108daaa601adf43dd30e3bf5a1e8a10e1cdbab226793398028fdd"
     }
   ],
-  "bytes": 50262
+  "bytes": 50124
 }
