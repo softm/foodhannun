@@ -4,7 +4,7 @@
   "status": "complete",
   "count": 24899,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I1020",
-  "attemptedAt": "2026-12-07T01:38:54+00:00",
+  "attemptedAt": "2026-12-14T08:52:32+00:00",
   "sourceFields": [
     "ENG_NM",
     "LCLAS_NM",
@@ -20,27 +20,27 @@
   "sourceTotal": 24899,
   "apiTotal": 24899,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Sun, 06 Dec 2026 15:14:07 GMT",
-  "bulkBytes": 607538,
-  "originalSha256": "446e1d837dd6d37a8e19266cb0cdf8daa50a3696102294c81323cea705be0f6c",
+  "sourceLastModified": "Sun, 13 Dec 2026 15:11:05 GMT",
+  "bulkBytes": 607481,
+  "originalSha256": "6e9888f7b52b4045213b795741a463e918d4e8ca2782ce7ee10222f7a706572e",
   "originalFile": "source-original.gz",
   "bulkPrefixHex": "1f8b0800000000000000ecbd6b6f1c47",
   "method": "official-bulk-file",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-07T01:39:09+00:00",
+  "fetchedAt": "2026-12-14T08:52:46+00:00",
   "uniqueRecords": 24899,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 10000,
-      "bytes": 252464,
-      "sha256": "23916445f89301773fa312d2cfdb8175b7dbbef634452b0abca8b5fa9b20b80b"
+      "bytes": 252469,
+      "sha256": "677830d6824c24c843ace7aa8b76a486fcc7d5eb5ebdea1ccb71f81ac5dd0fa9"
     },
     {
       "path": "records-0001.jsonl.gz",
       "count": 10000,
-      "bytes": 360527,
-      "sha256": "b1efae963c4fb419ad1b74517ab51a8b682641ea3a940156901f876cc4bd5560"
+      "bytes": 360419,
+      "sha256": "4b62e22908cb89ce2cf97b3c0d3d508c21f6cb98c87a0fe780a92755940933e6"
     },
     {
       "path": "records-0002.jsonl.gz",
@@ -49,5 +49,5 @@
       "sha256": "6a42199aa6450f57488f9676f2a95aff4af0c7851fb81b828c1f0a19117ea574"
     }
   ],
-  "bytes": 671991
+  "bytes": 671888
 }

@@ -2,9 +2,9 @@
   "id": "I2520",
   "name": "식품원재료코드",
   "status": "complete",
-  "count": 43642,
+  "count": 43644,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I2520",
-  "attemptedAt": "2026-12-07T01:39:12+00:00",
+  "attemptedAt": "2026-12-14T08:52:49+00:00",
   "sourceFields": [
     "ENG_NM",
     "LAST_UPDT_DTM",
@@ -24,24 +24,24 @@
     "VALD_BGN_DT",
     "VALD_END_DT"
   ],
-  "sourceTotal": 43642,
-  "apiTotal": 43642,
+  "sourceTotal": 43644,
+  "apiTotal": 43644,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Sun, 06 Dec 2026 15:31:04 GMT",
-  "bulkBytes": 1350678,
-  "originalSha256": "881548b3f208e9612fcd335825c29d93591ff7bfaa8d3143295c5f7dcc0e9138",
+  "sourceLastModified": "Sun, 13 Dec 2026 15:25:27 GMT",
+  "bulkBytes": 1350805,
+  "originalSha256": "9bcd1b91e980134e37be351dbdd08b43a24cd403535907ef5281d7b154f70100",
   "originalFile": "source-original.gz",
   "bulkPrefixHex": "1f8b0800000000000000e4bd6b731cd7",
   "method": "official-bulk-file",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-07T01:39:30+00:00",
-  "uniqueRecords": 43642,
+  "fetchedAt": "2026-12-14T08:53:07+00:00",
+  "uniqueRecords": 43644,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 10000,
-      "bytes": 372684,
-      "sha256": "bd9521c574d97aea5ebbb00b309d445cb4efc3bb310e415105fa42a16cfaf39b"
+      "bytes": 372704,
+      "sha256": "950821581c4ebe5e90bec1425e3405f11eee3ad3f86b2c0c2e9aed6cef05cd89"
     },
     {
       "path": "records-0001.jsonl.gz",
@@ -52,21 +52,21 @@
     {
       "path": "records-0002.jsonl.gz",
       "count": 10000,
-      "bytes": 473263,
-      "sha256": "13f9f33defb7f077bae7162f6e08165a40a9bc3f7e9b27429fb5288e7fc509fd"
+      "bytes": 473344,
+      "sha256": "ca31a9ee6fb81b0afd5cd28a5b0aaf0b99278f5d8ce0f7b173f062a5713a7e86"
     },
     {
       "path": "records-0003.jsonl.gz",
       "count": 10000,
-      "bytes": 175521,
-      "sha256": "d83e6ce6f3aa6bb1caf0589f50f9b1617966b8e17a0aeaad3e60bbc30a12095e"
+      "bytes": 175479,
+      "sha256": "faacaef76406a333db809f167dbccd71cb44902c276ff05547272d6984726b2b"
     },
     {
       "path": "records-0004.jsonl.gz",
-      "count": 3642,
-      "bytes": 69134,
-      "sha256": "88d9ee9846966c8545ae942f262c30503b082fbf2bb418f5576913dc1f5bbb62"
+      "count": 3644,
+      "bytes": 69187,
+      "sha256": "ae8a56e9c28fb5e73ea44f32a88c8d7a835851164b90e633bc3954d59f12de04"
     }
   ],
-  "bytes": 1498202
+  "bytes": 1498314
 }
