@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:32:47+00:00",
+  "generatedAt": "2026-12-16T18:58:39+00:00",
   "totalCollectedRecords": 2900818,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
@@ -3142,7 +3142,7 @@
       "status": "complete",
       "count": 397,
       "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-      "attemptedAt": "2026-12-16T08:05:18+00:00",
+      "attemptedAt": "2026-12-16T18:58:07+00:00",
       "sourceFields": [
         "ADDR",
         "BRCDNO",
@@ -3168,17 +3168,17 @@
       "apiTotal": 397,
       "method": "official-paginated-full",
       "countBasis": "api-row-count",
-      "fetchedAt": "2026-12-16T08:05:24+00:00",
+      "fetchedAt": "2026-12-16T18:58:11+00:00",
       "uniqueRecords": 397,
       "chunks": [
         {
           "path": "records-0000.jsonl.gz",
           "count": 397,
-          "bytes": 50130,
-          "sha256": "7426315100f80e10f1c6fd81846fa57a97a0560a8d538482064614c3a4665699"
+          "bytes": 50145,
+          "sha256": "35a2b02dac8b6a458bb86a3dd81bcb3a4e50a5a74bc1d58e6d3f99a37086eea5"
         }
       ],
-      "bytes": 50130
+      "bytes": 50145
     },
     {
       "id": "I0580",
@@ -4188,17 +4188,17 @@
       "recalls": {
         "mode": "recalls",
         "status": "success",
-        "startedAt": "2026-12-16T08:05:18+00:00",
-        "completedAt": "2026-12-16T08:05:51+00:00",
+        "startedAt": "2026-12-16T18:58:07+00:00",
+        "completedAt": "2026-12-16T18:58:39+00:00",
         "services": [
           "I0490"
         ],
         "failedServices": [],
         "bulkFallbackServices": [],
         "error": null,
-        "runId": "49749411645",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/49749411645",
-        "lastSuccessAt": "2026-12-16T08:05:51+00:00"
+        "runId": "49877925679",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/49877925679",
+        "lastSuccessAt": "2026-12-16T18:58:39+00:00"
       },
       "daily": {
         "mode": "daily",
