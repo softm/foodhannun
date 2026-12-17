@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:49:18+00:00",
+  "generatedAt": "2026-12-17T00:57:41+00:00",
   "totalCollectedRecords": 2901071,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
@@ -3142,7 +3142,7 @@
       "status": "complete",
       "count": 397,
       "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-      "attemptedAt": "2026-12-16T18:58:07+00:00",
+      "attemptedAt": "2026-12-17T00:57:27+00:00",
       "sourceFields": [
         "ADDR",
         "BRCDNO",
@@ -3168,7 +3168,7 @@
       "apiTotal": 397,
       "method": "official-paginated-full",
       "countBasis": "api-row-count",
-      "fetchedAt": "2026-12-16T18:58:11+00:00",
+      "fetchedAt": "2026-12-17T00:57:32+00:00",
       "uniqueRecords": 397,
       "chunks": [
         {
@@ -4187,17 +4187,17 @@
       "recalls": {
         "mode": "recalls",
         "status": "success",
-        "startedAt": "2026-12-16T18:58:07+00:00",
-        "completedAt": "2026-12-16T18:58:39+00:00",
+        "startedAt": "2026-12-17T00:57:27+00:00",
+        "completedAt": "2026-12-17T00:57:41+00:00",
         "services": [
           "I0490"
         ],
         "failedServices": [],
         "bulkFallbackServices": [],
         "error": null,
-        "runId": "49877925679",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/49877925679",
-        "lastSuccessAt": "2026-12-16T18:58:39+00:00"
+        "runId": "49945935976",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/49945935976",
+        "lastSuccessAt": "2026-12-17T00:57:41+00:00"
       },
       "daily": {
         "mode": "daily",
