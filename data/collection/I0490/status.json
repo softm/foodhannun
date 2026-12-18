@@ -4,7 +4,7 @@
   "status": "complete",
   "count": 398,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-  "attemptedAt": "2026-12-18T05:20:26+00:00",
+  "attemptedAt": "2026-12-18T12:43:11+00:00",
   "sourceFields": [
     "ADDR",
     "BRCDNO",
@@ -30,15 +30,15 @@
   "apiTotal": 398,
   "method": "official-paginated-full",
   "countBasis": "api-row-count",
-  "fetchedAt": "2026-12-18T05:20:29+00:00",
+  "fetchedAt": "2026-12-18T12:43:16+00:00",
   "uniqueRecords": 398,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 398,
-      "bytes": 50245,
-      "sha256": "e04abca29df562947923c1383b2dc50bdc1d6bd966ce73e2bc374dcbc3df74ae"
+      "bytes": 50226,
+      "sha256": "18a65f30f956b8a128baf9519b7415c8538ad6b76bb01e894ab751832bcf375c"
     }
   ],
-  "bytes": 50245
+  "bytes": 50226
 }
