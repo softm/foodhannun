@@ -18,19 +18,23 @@
     },
     "daily": {
       "mode": "daily",
-      "status": "success",
-      "startedAt": "2026-12-18T22:36:38+00:00",
-      "completedAt": "2026-12-18T22:42:23+00:00",
+      "status": "partial",
+      "startedAt": "2026-12-19T21:50:09+00:00",
+      "completedAt": "2026-12-19T22:42:53+00:00",
       "services": [
         "I1250",
         "C002",
         "I0580"
       ],
-      "failedServices": [],
+      "failedServices": [
+        "I1250",
+        "C002",
+        "I0580"
+      ],
       "bulkFallbackServices": [],
       "error": null,
-      "runId": "50402347460",
-      "runUrl": "https://github.com/softm/foodhannun/actions/runs/50402347460",
+      "runId": "50543819814",
+      "runUrl": "https://github.com/softm/foodhannun/actions/runs/50543819814",
       "lastSuccessAt": "2026-12-18T22:42:23+00:00"
     },
     "recipes": {
