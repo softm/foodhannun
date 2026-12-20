@@ -2,9 +2,9 @@
   "id": "I2520",
   "name": "식품원재료코드",
   "status": "complete",
-  "count": 43644,
+  "count": 43648,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I2520",
-  "attemptedAt": "2026-12-14T08:52:49+00:00",
+  "attemptedAt": "2026-12-20T22:59:10+00:00",
   "sourceFields": [
     "ENG_NM",
     "LAST_UPDT_DTM",
@@ -24,18 +24,18 @@
     "VALD_BGN_DT",
     "VALD_END_DT"
   ],
-  "sourceTotal": 43644,
-  "apiTotal": 43644,
+  "sourceTotal": 43648,
+  "apiTotal": 43648,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Sun, 13 Dec 2026 15:25:27 GMT",
-  "bulkBytes": 1350805,
-  "originalSha256": "9bcd1b91e980134e37be351dbdd08b43a24cd403535907ef5281d7b154f70100",
+  "sourceLastModified": "Sun, 20 Dec 2026 15:30:53 GMT",
+  "bulkBytes": 1351003,
+  "originalSha256": "3ed6835df4df09c003b3d35bd23dfc191d951749f29abdc2f2f069815767610b",
   "originalFile": "source-original.gz",
   "bulkPrefixHex": "1f8b0800000000000000e4bd6b731cd7",
   "method": "official-bulk-file",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-14T08:53:07+00:00",
-  "uniqueRecords": 43644,
+  "fetchedAt": "2026-12-20T22:59:29+00:00",
+  "uniqueRecords": 43648,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
@@ -52,21 +52,21 @@
     {
       "path": "records-0002.jsonl.gz",
       "count": 10000,
-      "bytes": 473344,
-      "sha256": "ca31a9ee6fb81b0afd5cd28a5b0aaf0b99278f5d8ce0f7b173f062a5713a7e86"
+      "bytes": 473542,
+      "sha256": "514a50d4f8d0259ae7e43b069817e75f35830ae9fe162e16da3dc273a8dc91bf"
     },
     {
       "path": "records-0003.jsonl.gz",
       "count": 10000,
-      "bytes": 175479,
-      "sha256": "faacaef76406a333db809f167dbccd71cb44902c276ff05547272d6984726b2b"
+      "bytes": 175422,
+      "sha256": "da401ad58c91de30b6d7ea17cfbd9fdc4e213716d00652e6a035d5830fed808c"
     },
     {
       "path": "records-0004.jsonl.gz",
-      "count": 3644,
-      "bytes": 69187,
-      "sha256": "ae8a56e9c28fb5e73ea44f32a88c8d7a835851164b90e633bc3954d59f12de04"
+      "count": 3648,
+      "bytes": 69312,
+      "sha256": "ee46e0bd22dccbaa0f220e866df95d0d63a366b4576b8cb1fd58bbcd9f13c150"
     }
   ],
-  "bytes": 1498314
+  "bytes": 1498580
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T22:09:33+00:00",
-  "totalCollectedRecords": 2902351,
+  "generatedAt": "2026-12-20T22:59:57+00:00",
+  "totalCollectedRecords": 2902359,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
   "datasets": [
@@ -3239,9 +3239,9 @@
       "id": "I1020",
       "name": "식품원재료 정보",
       "status": "complete",
-      "count": 24899,
+      "count": 24903,
       "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I1020",
-      "attemptedAt": "2026-12-14T08:52:32+00:00",
+      "attemptedAt": "2026-12-20T22:58:51+00:00",
       "sourceFields": [
         "ENG_NM",
         "LCLAS_NM",
@@ -3254,18 +3254,18 @@
         "USE_CND_NM",
         "USE_CND_STDR_CN"
       ],
-      "sourceTotal": 24899,
-      "apiTotal": 24899,
+      "sourceTotal": 24903,
+      "apiTotal": 24903,
       "bulkContentType": "application/gzip",
-      "sourceLastModified": "Sun, 13 Dec 2026 15:11:05 GMT",
-      "bulkBytes": 607481,
-      "originalSha256": "6e9888f7b52b4045213b795741a463e918d4e8ca2782ce7ee10222f7a706572e",
+      "sourceLastModified": "Sun, 20 Dec 2026 15:13:11 GMT",
+      "bulkBytes": 607632,
+      "originalSha256": "4b8a6e4224a19af03c8baf5612433a87b72e7877b7011762b72de20dbb354a36",
       "originalFile": "source-original.gz",
       "bulkPrefixHex": "1f8b0800000000000000ecbd6b6f1c47",
       "method": "official-bulk-file",
       "countBasis": "official-file-row-count",
-      "fetchedAt": "2026-12-14T08:52:46+00:00",
-      "uniqueRecords": 24899,
+      "fetchedAt": "2026-12-20T22:59:07+00:00",
+      "uniqueRecords": 24903,
       "chunks": [
         {
           "path": "records-0000.jsonl.gz",
@@ -3276,17 +3276,17 @@
         {
           "path": "records-0001.jsonl.gz",
           "count": 10000,
-          "bytes": 360419,
-          "sha256": "4b62e22908cb89ce2cf97b3c0d3d508c21f6cb98c87a0fe780a92755940933e6"
+          "bytes": 360556,
+          "sha256": "86a315f261b0967ebe72bfd15d851b427868e2ce2588689f958b65ecb456bfa8"
         },
         {
           "path": "records-0002.jsonl.gz",
-          "count": 4899,
-          "bytes": 59000,
-          "sha256": "6a42199aa6450f57488f9676f2a95aff4af0c7851fb81b828c1f0a19117ea574"
+          "count": 4903,
+          "bytes": 59022,
+          "sha256": "6e888273da2d778b14af5ed6eae67ffe90ccfe91c671b65b1861c956139e63c1"
         }
       ],
-      "bytes": 671888
+      "bytes": 672047
     },
     {
       "id": "I1250",
@@ -3995,9 +3995,9 @@
       "id": "I2520",
       "name": "식품원재료코드",
       "status": "complete",
-      "count": 43644,
+      "count": 43648,
       "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I2520",
-      "attemptedAt": "2026-12-14T08:52:49+00:00",
+      "attemptedAt": "2026-12-20T22:59:10+00:00",
       "sourceFields": [
         "ENG_NM",
         "LAST_UPDT_DTM",
@@ -4017,18 +4017,18 @@
         "VALD_BGN_DT",
         "VALD_END_DT"
       ],
-      "sourceTotal": 43644,
-      "apiTotal": 43644,
+      "sourceTotal": 43648,
+      "apiTotal": 43648,
       "bulkContentType": "application/gzip",
-      "sourceLastModified": "Sun, 13 Dec 2026 15:25:27 GMT",
-      "bulkBytes": 1350805,
-      "originalSha256": "9bcd1b91e980134e37be351dbdd08b43a24cd403535907ef5281d7b154f70100",
+      "sourceLastModified": "Sun, 20 Dec 2026 15:30:53 GMT",
+      "bulkBytes": 1351003,
+      "originalSha256": "3ed6835df4df09c003b3d35bd23dfc191d951749f29abdc2f2f069815767610b",
       "originalFile": "source-original.gz",
       "bulkPrefixHex": "1f8b0800000000000000e4bd6b731cd7",
       "method": "official-bulk-file",
       "countBasis": "official-file-row-count",
-      "fetchedAt": "2026-12-14T08:53:07+00:00",
-      "uniqueRecords": 43644,
+      "fetchedAt": "2026-12-20T22:59:29+00:00",
+      "uniqueRecords": 43648,
       "chunks": [
         {
           "path": "records-0000.jsonl.gz",
@@ -4045,23 +4045,23 @@
         {
           "path": "records-0002.jsonl.gz",
           "count": 10000,
-          "bytes": 473344,
-          "sha256": "ca31a9ee6fb81b0afd5cd28a5b0aaf0b99278f5d8ce0f7b173f062a5713a7e86"
+          "bytes": 473542,
+          "sha256": "514a50d4f8d0259ae7e43b069817e75f35830ae9fe162e16da3dc273a8dc91bf"
         },
         {
           "path": "records-0003.jsonl.gz",
           "count": 10000,
-          "bytes": 175479,
-          "sha256": "faacaef76406a333db809f167dbccd71cb44902c276ff05547272d6984726b2b"
+          "bytes": 175422,
+          "sha256": "da401ad58c91de30b6d7ea17cfbd9fdc4e213716d00652e6a035d5830fed808c"
         },
         {
           "path": "records-0004.jsonl.gz",
-          "count": 3644,
-          "bytes": 69187,
-          "sha256": "ae8a56e9c28fb5e73ea44f32a88c8d7a835851164b90e633bc3954d59f12de04"
+          "count": 3648,
+          "bytes": 69312,
+          "sha256": "ee46e0bd22dccbaa0f220e866df95d0d63a366b4576b8cb1fd58bbcd9f13c150"
         }
       ],
-      "bytes": 1498314
+      "bytes": 1498580
     },
     {
       "id": "rda",
@@ -4116,9 +4116,9 @@
     "linksPath": "data/food-links.json.gz"
   },
   "officialSourceIntegration": {
-    "sourceRecords": 2540793,
-    "indexedRecords": 2540793,
-    "lookupPointers": 2940762
+    "sourceRecords": 2540801,
+    "indexedRecords": 2540801,
+    "lookupPointers": 2940782
   },
   "automation": {
     "timeZone": "Asia/Seoul",
@@ -4232,8 +4232,8 @@
       "weekly": {
         "mode": "weekly",
         "status": "success",
-        "startedAt": "2026-12-14T08:52:32+00:00",
-        "completedAt": "2026-12-14T08:53:40+00:00",
+        "startedAt": "2026-12-20T22:58:51+00:00",
+        "completedAt": "2026-12-20T22:59:57+00:00",
         "services": [
           "I1020",
           "I2520"
@@ -4241,9 +4241,9 @@
         "failedServices": [],
         "bulkFallbackServices": [],
         "error": null,
-        "runId": "49247811674",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/49247811674",
-        "lastSuccessAt": "2026-12-14T08:53:40+00:00"
+        "runId": "50691568063",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/50691568063",
+        "lastSuccessAt": "2026-12-20T22:59:57+00:00"
       },
       "nutrition": {
         "mode": "nutrition",

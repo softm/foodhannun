@@ -2,9 +2,9 @@
   "id": "I1020",
   "name": "식품원재료 정보",
   "status": "complete",
-  "count": 24899,
+  "count": 24903,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I1020",
-  "attemptedAt": "2026-12-14T08:52:32+00:00",
+  "attemptedAt": "2026-12-20T22:58:51+00:00",
   "sourceFields": [
     "ENG_NM",
     "LCLAS_NM",
@@ -17,18 +17,18 @@
     "USE_CND_NM",
     "USE_CND_STDR_CN"
   ],
-  "sourceTotal": 24899,
-  "apiTotal": 24899,
+  "sourceTotal": 24903,
+  "apiTotal": 24903,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Sun, 13 Dec 2026 15:11:05 GMT",
-  "bulkBytes": 607481,
-  "originalSha256": "6e9888f7b52b4045213b795741a463e918d4e8ca2782ce7ee10222f7a706572e",
+  "sourceLastModified": "Sun, 20 Dec 2026 15:13:11 GMT",
+  "bulkBytes": 607632,
+  "originalSha256": "4b8a6e4224a19af03c8baf5612433a87b72e7877b7011762b72de20dbb354a36",
   "originalFile": "source-original.gz",
   "bulkPrefixHex": "1f8b0800000000000000ecbd6b6f1c47",
   "method": "official-bulk-file",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-14T08:52:46+00:00",
-  "uniqueRecords": 24899,
+  "fetchedAt": "2026-12-20T22:59:07+00:00",
+  "uniqueRecords": 24903,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
@@ -39,15 +39,15 @@
     {
       "path": "records-0001.jsonl.gz",
       "count": 10000,
-      "bytes": 360419,
-      "sha256": "4b62e22908cb89ce2cf97b3c0d3d508c21f6cb98c87a0fe780a92755940933e6"
+      "bytes": 360556,
+      "sha256": "86a315f261b0967ebe72bfd15d851b427868e2ce2588689f958b65ecb456bfa8"
     },
     {
       "path": "records-0002.jsonl.gz",
-      "count": 4899,
-      "bytes": 59000,
-      "sha256": "6a42199aa6450f57488f9676f2a95aff4af0c7851fb81b828c1f0a19117ea574"
+      "count": 4903,
+      "bytes": 59022,
+      "sha256": "6e888273da2d778b14af5ed6eae67ffe90ccfe91c671b65b1861c956139e63c1"
     }
   ],
-  "bytes": 671888
+  "bytes": 672047
 }
