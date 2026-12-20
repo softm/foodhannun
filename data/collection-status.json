@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:33:09+00:00",
+  "generatedAt": "2026-12-20T23:59:14+00:00",
   "totalCollectedRecords": 2902359,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
@@ -4247,19 +4247,23 @@
       },
       "nutrition": {
         "mode": "nutrition",
-        "status": "success",
-        "startedAt": "2026-12-14T09:08:57+00:00",
-        "completedAt": "2026-12-14T09:14:49+00:00",
+        "status": "failed",
+        "startedAt": "2026-12-20T23:52:30+00:00",
+        "completedAt": "2026-12-20T23:59:14+00:00",
         "services": [
           "foods",
           "processed-foods",
           "supplements"
         ],
-        "failedServices": [],
+        "failedServices": [
+          "foods",
+          "processed-foods",
+          "supplements"
+        ],
         "bulkFallbackServices": [],
-        "error": null,
-        "runId": "49250736756",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/49250736756",
+        "error": "검증·변환 실패: CalledProcessError. 마지막 정상 수집본을 유지합니다.",
+        "runId": "50696768856",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/50696768856",
         "lastSuccessAt": "2026-12-14T09:14:49+00:00"
       }
     }
