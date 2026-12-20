@@ -3,17 +3,19 @@
   "runs": {
     "recalls": {
       "mode": "recalls",
-      "status": "success",
-      "startedAt": "2026-12-19T23:54:35+00:00",
-      "completedAt": "2026-12-19T23:54:50+00:00",
+      "status": "partial",
+      "startedAt": "2026-12-20T05:01:41+00:00",
+      "completedAt": "2026-12-20T05:36:42+00:00",
       "services": [
         "I0490"
       ],
-      "failedServices": [],
+      "failedServices": [
+        "I0490"
+      ],
       "bulkFallbackServices": [],
       "error": null,
-      "runId": "50556130800",
-      "runUrl": "https://github.com/softm/foodhannun/actions/runs/50556130800",
+      "runId": "50583252970",
+      "runUrl": "https://github.com/softm/foodhannun/actions/runs/50583252970",
       "lastSuccessAt": "2026-12-19T23:54:50+00:00"
     },
     "daily": {
