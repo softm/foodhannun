@@ -2,9 +2,9 @@
   "id": "I0580",
   "name": "HACCP 적용업소 지정 현황",
   "status": "complete",
-  "count": 26220,
+  "count": 26223,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0580",
-  "attemptedAt": "2026-12-18T22:39:49+00:00",
+  "attemptedAt": "2026-12-20T22:06:59+00:00",
   "sourceFields": [
     "ASGN_CANCL_DT",
     "BSSH_NM",
@@ -20,41 +20,37 @@
     "PRSDNT_NM",
     "SITE_ADDR"
   ],
-  "sourceTotal": 26220,
-  "apiTotal": 26222,
+  "sourceTotal": 26223,
+  "apiTotal": 26223,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Fri, 18 Dec 2026 15:09:41 GMT",
-  "bulkBytes": 876025,
-  "originalSha256": "0984302e3caa67482d835c5a31e02d4c0005c366e49cb274dc69b8d3d2bd297d",
+  "sourceLastModified": "Sun, 20 Dec 2026 15:10:10 GMT",
+  "bulkBytes": 876240,
+  "originalSha256": "ae6e14c9d3c148adb2f0056a99ac408b75035fdbb52dd92a8046da40fa24789e",
   "originalFile": "source-original.gz",
-  "bulkPrefixHex": "1f8b0800000000000000e4bd5b6f1b59",
+  "bulkPrefixHex": "1f8b0800000000000000dcbd6d6f1b59",
   "method": "official-bulk-file",
-  "countNote": "공식 전체파일 26,220행 / 실시간 API 26,222건으로 건수가 다릅니다. 전체파일 기준 수집.",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-18T22:40:05+00:00",
-  "uniqueRecords": 26220,
+  "fetchedAt": "2026-12-20T22:07:16+00:00",
+  "uniqueRecords": 26223,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 10000,
-      "bytes": 377191,
-      "sha256": "5e2872c1cbaec40a3b71ad6d63b1458fbc64c08ebb80e954c2700131a2923d50"
+      "bytes": 377626,
+      "sha256": "4b6044a82ffc2894954935d11a5ce754ac1a6a2581fbdb94c3b6cfa0f3433ea7"
     },
     {
       "path": "records-0001.jsonl.gz",
       "count": 10000,
-      "bytes": 397600,
-      "sha256": "a3bb40c3d5fa20cd0f7438fae9384f42c763b7e962819eec42af53ebca4561e7"
+      "bytes": 397340,
+      "sha256": "e8ce11d3631df3823244eff22e6d3cffd0d2bf93dd331beab20c772f245061a6"
     },
     {
       "path": "records-0002.jsonl.gz",
-      "count": 6220,
-      "bytes": 249836,
-      "sha256": "d356b8bc521bb983f2017d3829ef5b22955d20ffc5a8e5fbc7e47a464a842e0e"
+      "count": 6223,
+      "bytes": 249960,
+      "sha256": "eb6dcacd8b444b85728f5b9b3caa974c405eae9c933689b2a6d06a80ec7aaf66"
     }
   ],
-  "bytes": 1024627,
-  "lastAttemptAt": "2026-12-19T22:42:42+00:00",
-  "lastAttemptStatus": "failed",
-  "lastAttemptReason": "공식 API 연결 실패 또는 응답 시간 초과"
+  "bytes": 1024926
 }
