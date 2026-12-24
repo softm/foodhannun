@@ -4,7 +4,7 @@
   "status": "complete",
   "count": 397,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-  "attemptedAt": "2026-12-24T01:29:01+00:00",
+  "attemptedAt": "2026-12-24T08:52:05+00:00",
   "sourceFields": [
     "ADDR",
     "BRCDNO",
@@ -28,17 +28,26 @@
   ],
   "sourceTotal": 397,
   "apiTotal": 397,
-  "method": "official-paginated-full",
-  "countBasis": "api-row-count",
-  "fetchedAt": "2026-12-24T01:29:06+00:00",
+  "bulkContentType": "application/gzip",
+  "sourceLastModified": "Wed, 23 Dec 2026 15:16:04 GMT",
+  "bulkBytes": 46703,
+  "originalSha256": "e1ac282df8418ebcec2d9321a8833a2dc4211a3cd36d4be38bb4e86b96a826f2",
+  "originalFile": "source-original.gz",
+  "bulkPrefixHex": "1f8b0800000000000000ecbd6d6f5b57",
+  "method": "official-bulk-file",
+  "countBasis": "official-file-row-count",
+  "fetchedAt": "2026-12-24T08:52:13+00:00",
   "uniqueRecords": 397,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 397,
-      "bytes": 50145,
-      "sha256": "5e39562265d7a7bf824d5080c5c9c59edfe3f4fc2d091dce0e3182031cfe7286"
+      "bytes": 50138,
+      "sha256": "4beb745cb6262872befa15219f4983ec3e332502f9abd0e491a7a5be39b7dbee"
     }
   ],
-  "bytes": 50145
+  "bytes": 50138,
+  "apiPageAttemptStatus": "failed",
+  "apiPageAttemptReason": "원본 397건 / 수집 398건 불일치",
+  "freshnessNote": "실시간 API 전체 건수 대조 실패로 공식 전체파일 기준 조회. 원본 397건 / 수집 398건 불일치"
 }
