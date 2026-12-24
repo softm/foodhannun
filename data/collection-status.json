@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:29:36+00:00",
+  "generatedAt": "2026-12-24T01:34:15+00:00",
   "totalCollectedRecords": 2901520,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
@@ -10,7 +10,7 @@
       "status": "complete",
       "count": 1156,
       "sourceTotal": 1156,
-      "fetchedAt": "2026-12-23T01:29:19Z",
+      "fetchedAt": "2026-12-24T01:34:13Z",
       "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=COOKRCP01",
       "path": "data/recipes.json"
     },
@@ -4104,7 +4104,7 @@
       "withoutCandidates": 750,
       "shownCandidates": 1317
     },
-    "recipeSha256": "713dcd67b031e2904f980630ac8386ee612320de36ddd980433206ddb4ee6b64",
+    "recipeSha256": "41ad643c753008bf176d49817201b2b0dc6c8661aaef363d06154536dfb9f559",
     "foodIndexSha256": "95a9cec12c012ea9f4708d5309154ca61e65bc795d4338f74ac5eadb3b812c3c",
     "rules": [
       "이름 일치·별칭 일치·가장 구체적인 음식명 포함 후보를 구분",
@@ -4218,17 +4218,17 @@
       "recipes": {
         "mode": "recipes",
         "status": "success",
-        "startedAt": "2026-12-23T01:29:09+00:00",
-        "completedAt": "2026-12-23T01:29:20+00:00",
+        "startedAt": "2026-12-24T01:33:55+00:00",
+        "completedAt": "2026-12-24T01:34:15+00:00",
         "services": [
           "COOKRCP01"
         ],
         "failedServices": [],
         "bulkFallbackServices": [],
         "error": null,
-        "runId": "51218343620",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/51218343620",
-        "lastSuccessAt": "2026-12-23T01:29:20+00:00"
+        "runId": "51482934800",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/51482934800",
+        "lastSuccessAt": "2026-12-24T01:34:15+00:00"
       },
       "weekly": {
         "mode": "weekly",
