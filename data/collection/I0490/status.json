@@ -4,7 +4,7 @@
   "status": "complete",
   "count": 397,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-  "attemptedAt": "2026-12-24T16:31:19+00:00",
+  "attemptedAt": "2026-12-24T22:00:11+00:00",
   "sourceFields": [
     "ADDR",
     "BRCDNO",
@@ -27,17 +27,10 @@
     "TELNO"
   ],
   "sourceTotal": 397,
-  "apiTotal": 398,
-  "bulkContentType": "application/gzip",
-  "sourceLastModified": "Thu, 24 Dec 2026 15:12:05 GMT",
-  "bulkBytes": 46641,
-  "originalSha256": "2b0319a5b123e0c1a3efb42f3d66ccbb1fff81ffb0c54b9d83844175c1eb902f",
-  "originalFile": "source-original.gz",
-  "bulkPrefixHex": "1f8b0800000000000000ecbd7d6f5b67",
-  "method": "official-bulk-file",
-  "countNote": "공식 전체파일 397행 / 실시간 API 398건으로 건수가 다릅니다. 전체파일 기준 수집.",
-  "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-24T16:31:27+00:00",
+  "apiTotal": 397,
+  "method": "official-paginated-full",
+  "countBasis": "api-row-count",
+  "fetchedAt": "2026-12-24T22:00:15+00:00",
   "uniqueRecords": 397,
   "chunks": [
     {
@@ -47,8 +40,5 @@
       "sha256": "32a1604664650c1e14763d804be072197b71a3d01e156dde824dc46cff611389"
     }
   ],
-  "bytes": 50118,
-  "apiPageAttemptStatus": "failed",
-  "apiPageAttemptReason": "수집 중 전체 건수 변동 또는 빈 페이지",
-  "freshnessNote": "실시간 API 전체 건수 대조 실패로 공식 전체파일 기준 조회. 수집 중 전체 건수 변동 또는 빈 페이지"
+  "bytes": 50118
 }
