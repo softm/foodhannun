@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:54:33+00:00",
+  "generatedAt": "2026-12-26T00:13:48+00:00",
   "totalCollectedRecords": 2902209,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
@@ -2945,7 +2945,10 @@
           "sha256": "f5990fad4be0577ec92649ebfd074a9dacd6eddd0dded69995262272dc9b8996"
         }
       ],
-      "bytes": 68849995
+      "bytes": 68849995,
+      "lastAttemptAt": "2026-12-25T23:56:05+00:00",
+      "lastAttemptStatus": "failed",
+      "lastAttemptReason": "공식 API 연결 실패 또는 응답 시간 초과"
     },
     {
       "id": "C005",
@@ -3234,7 +3237,10 @@
           "sha256": "c99fe2d5bcbb5e6009f046b9f953ac1284db243e176243c454e2470590e60b90"
         }
       ],
-      "bytes": 1027092
+      "bytes": 1027092,
+      "lastAttemptAt": "2026-12-26T00:13:38+00:00",
+      "lastAttemptStatus": "failed",
+      "lastAttemptReason": "공식 API 연결 실패 또는 응답 시간 초과"
     },
     {
       "id": "I1020",
@@ -3990,7 +3996,10 @@
           "sha256": "fadbe2069a835376d5ca763c504856bf7f582ab87ddae35dac97c1180b49d9d1"
         }
       ],
-      "bytes": 42345170
+      "bytes": 42345170,
+      "lastAttemptAt": "2026-12-25T23:38:33+00:00",
+      "lastAttemptStatus": "failed",
+      "lastAttemptReason": "공식 API 연결 실패 또는 응답 시간 초과"
     },
     {
       "id": "I2520",
@@ -4200,19 +4209,23 @@
       },
       "daily": {
         "mode": "daily",
-        "status": "success",
-        "startedAt": "2026-12-24T23:20:31+00:00",
-        "completedAt": "2026-12-24T23:26:00+00:00",
+        "status": "partial",
+        "startedAt": "2026-12-25T23:21:05+00:00",
+        "completedAt": "2026-12-26T00:13:48+00:00",
         "services": [
           "I1250",
           "C002",
           "I0580"
         ],
-        "failedServices": [],
+        "failedServices": [
+          "I1250",
+          "C002",
+          "I0580"
+        ],
         "bulkFallbackServices": [],
         "error": null,
-        "runId": "51685046980",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/51685046980",
+        "runId": "51862725548",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/51862725548",
         "lastSuccessAt": "2026-12-24T23:26:00+00:00"
       },
       "recipes": {
