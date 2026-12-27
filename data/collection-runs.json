@@ -35,20 +35,18 @@
     },
     "recipes": {
       "mode": "recipes",
-      "status": "failed",
-      "startedAt": "2026-12-26T01:20:43+00:00",
-      "completedAt": "2026-12-26T01:21:29+00:00",
+      "status": "success",
+      "startedAt": "2026-12-27T00:56:18+00:00",
+      "completedAt": "2026-12-27T00:56:34+00:00",
       "services": [
         "COOKRCP01"
       ],
-      "failedServices": [
-        "COOKRCP01"
-      ],
+      "failedServices": [],
       "bulkFallbackServices": [],
-      "error": "검증·변환 실패: CalledProcessError. 마지막 정상 수집본을 유지합니다.",
-      "runId": "51876053233",
-      "runUrl": "https://github.com/softm/foodhannun/actions/runs/51876053233",
-      "lastSuccessAt": "2026-12-24T01:34:15+00:00"
+      "error": null,
+      "runId": "52034252652",
+      "runUrl": "https://github.com/softm/foodhannun/actions/runs/52034252652",
+      "lastSuccessAt": "2026-12-27T00:56:34+00:00"
     },
     "weekly": {
       "mode": "weekly",
