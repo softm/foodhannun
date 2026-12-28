@@ -50,18 +50,21 @@
     },
     "weekly": {
       "mode": "weekly",
-      "status": "success",
-      "startedAt": "2026-12-20T22:58:51+00:00",
-      "completedAt": "2026-12-20T22:59:57+00:00",
+      "status": "partial",
+      "startedAt": "2026-12-27T23:26:01+00:00",
+      "completedAt": "2026-12-28T00:01:14+00:00",
       "services": [
         "I1020",
         "I2520"
       ],
-      "failedServices": [],
+      "failedServices": [
+        "I1020",
+        "I2520"
+      ],
       "bulkFallbackServices": [],
       "error": null,
-      "runId": "50691568063",
-      "runUrl": "https://github.com/softm/foodhannun/actions/runs/50691568063",
+      "runId": "52187592243",
+      "runUrl": "https://github.com/softm/foodhannun/actions/runs/52187592243",
       "lastSuccessAt": "2026-12-20T22:59:57+00:00"
     },
     "nutrition": {
