@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:46:46+00:00",
+  "generatedAt": "2026-12-29T09:32:34+00:00",
   "totalCollectedRecords": 2902513,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
@@ -3141,7 +3141,7 @@
       "status": "complete",
       "count": 393,
       "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-      "attemptedAt": "2026-12-28T17:48:16+00:00",
+      "attemptedAt": "2026-12-29T09:32:14+00:00",
       "sourceFields": [
         "ADDR",
         "BRCDNO",
@@ -3165,9 +3165,15 @@
       ],
       "sourceTotal": 393,
       "apiTotal": 393,
-      "method": "official-paginated-full",
-      "countBasis": "api-row-count",
-      "fetchedAt": "2026-12-28T17:48:20+00:00",
+      "bulkContentType": "application/gzip",
+      "sourceLastModified": "Mon, 28 Dec 2026 15:17:11 GMT",
+      "bulkBytes": 46095,
+      "originalSha256": "721859f7eadd2d607c76a1e3df09373f368228ee9eaba0995cb01f2b61b81589",
+      "originalFile": "source-original.gz",
+      "bulkPrefixHex": "1f8b0800000000000000ecbd6d6f5b57",
+      "method": "official-bulk-file",
+      "countBasis": "official-file-row-count",
+      "fetchedAt": "2026-12-29T09:32:24+00:00",
       "uniqueRecords": 393,
       "chunks": [
         {
@@ -3178,9 +3184,9 @@
         }
       ],
       "bytes": 49483,
-      "lastAttemptAt": "2026-12-29T02:28:16+00:00",
-      "lastAttemptStatus": "failed",
-      "lastAttemptReason": "공식 API 연결 실패 또는 응답 시간 초과"
+      "apiPageAttemptStatus": "failed",
+      "apiPageAttemptReason": "원본 393건 / 수집 395건 불일치",
+      "freshnessNote": "실시간 API 전체 건수 대조 실패로 공식 전체파일 기준 조회. 원본 393건 / 수집 395건 불일치"
     },
     {
       "id": "I0580",
@@ -4195,20 +4201,20 @@
     "runs": {
       "recalls": {
         "mode": "recalls",
-        "status": "partial",
-        "startedAt": "2026-12-29T01:53:21+00:00",
-        "completedAt": "2026-12-29T02:28:26+00:00",
+        "status": "warning",
+        "startedAt": "2026-12-29T09:32:10+00:00",
+        "completedAt": "2026-12-29T09:32:34+00:00",
         "services": [
           "I0490"
         ],
-        "failedServices": [
+        "failedServices": [],
+        "bulkFallbackServices": [
           "I0490"
         ],
-        "bulkFallbackServices": [],
         "error": null,
-        "runId": "52428403429",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/52428403429",
-        "lastSuccessAt": "2026-12-28T17:48:48+00:00"
+        "runId": "52491553663",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/52491553663",
+        "lastSuccessAt": "2026-12-29T09:32:34+00:00"
       },
       "daily": {
         "mode": "daily",
