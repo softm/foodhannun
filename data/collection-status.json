@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:32:34+00:00",
-  "totalCollectedRecords": 2902513,
+  "generatedAt": "2026-12-29T18:02:06+00:00",
+  "totalCollectedRecords": 2902515,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
   "datasets": [
@@ -3139,9 +3139,9 @@
       "id": "I0490",
       "name": "회수·판매중지 정보",
       "status": "complete",
-      "count": 393,
+      "count": 395,
       "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0490",
-      "attemptedAt": "2026-12-29T09:32:14+00:00",
+      "attemptedAt": "2026-12-29T18:01:42+00:00",
       "sourceFields": [
         "ADDR",
         "BRCDNO",
@@ -3163,30 +3163,21 @@
         "RTRVL_GRDCD_NM",
         "TELNO"
       ],
-      "sourceTotal": 393,
-      "apiTotal": 393,
-      "bulkContentType": "application/gzip",
-      "sourceLastModified": "Mon, 28 Dec 2026 15:17:11 GMT",
-      "bulkBytes": 46095,
-      "originalSha256": "721859f7eadd2d607c76a1e3df09373f368228ee9eaba0995cb01f2b61b81589",
-      "originalFile": "source-original.gz",
-      "bulkPrefixHex": "1f8b0800000000000000ecbd6d6f5b57",
-      "method": "official-bulk-file",
-      "countBasis": "official-file-row-count",
-      "fetchedAt": "2026-12-29T09:32:24+00:00",
-      "uniqueRecords": 393,
+      "sourceTotal": 395,
+      "apiTotal": 395,
+      "method": "official-paginated-full",
+      "countBasis": "api-row-count",
+      "fetchedAt": "2026-12-29T18:01:46+00:00",
+      "uniqueRecords": 395,
       "chunks": [
         {
           "path": "records-0000.jsonl.gz",
-          "count": 393,
-          "bytes": 49483,
-          "sha256": "ea3dcc3066113426b20bc59da15fa704d07866b5dc10cf7e33add93f03fcf3b2"
+          "count": 395,
+          "bytes": 49759,
+          "sha256": "db3db6563f4758f9d1facbfb1bc0b6cc47ede09ae8ddb47ac1261e9fc614b6f1"
         }
       ],
-      "bytes": 49483,
-      "apiPageAttemptStatus": "failed",
-      "apiPageAttemptReason": "원본 393건 / 수집 395건 불일치",
-      "freshnessNote": "실시간 API 전체 건수 대조 실패로 공식 전체파일 기준 조회. 원본 393건 / 수집 395건 불일치"
+      "bytes": 49759
     },
     {
       "id": "I0580",
@@ -4133,9 +4124,9 @@
     "linksPath": "data/food-links.json.gz"
   },
   "officialSourceIntegration": {
-    "sourceRecords": 2540955,
-    "indexedRecords": 2540955,
-    "lookupPointers": 2940935
+    "sourceRecords": 2540957,
+    "indexedRecords": 2540957,
+    "lookupPointers": 2940938
   },
   "automation": {
     "timeZone": "Asia/Seoul",
@@ -4201,20 +4192,18 @@
     "runs": {
       "recalls": {
         "mode": "recalls",
-        "status": "warning",
-        "startedAt": "2026-12-29T09:32:10+00:00",
-        "completedAt": "2026-12-29T09:32:34+00:00",
+        "status": "success",
+        "startedAt": "2026-12-29T18:01:42+00:00",
+        "completedAt": "2026-12-29T18:02:06+00:00",
         "services": [
           "I0490"
         ],
         "failedServices": [],
-        "bulkFallbackServices": [
-          "I0490"
-        ],
+        "bulkFallbackServices": [],
         "error": null,
-        "runId": "52491553663",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/52491553663",
-        "lastSuccessAt": "2026-12-29T09:32:34+00:00"
+        "runId": "52580335602",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/52580335602",
+        "lastSuccessAt": "2026-12-29T18:02:06+00:00"
       },
       "daily": {
         "mode": "daily",
