@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:48:48+00:00",
+  "generatedAt": "2026-12-29T02:28:26+00:00",
   "totalCollectedRecords": 2902329,
   "completeDatasets": 11,
   "nutritionRecords": 360402,
@@ -3177,7 +3177,10 @@
           "sha256": "ea3dcc3066113426b20bc59da15fa704d07866b5dc10cf7e33add93f03fcf3b2"
         }
       ],
-      "bytes": 49483
+      "bytes": 49483,
+      "lastAttemptAt": "2026-12-29T02:28:16+00:00",
+      "lastAttemptStatus": "failed",
+      "lastAttemptReason": "공식 API 연결 실패 또는 응답 시간 초과"
     },
     {
       "id": "I0580",
@@ -4190,17 +4193,19 @@
     "runs": {
       "recalls": {
         "mode": "recalls",
-        "status": "success",
-        "startedAt": "2026-12-28T17:48:16+00:00",
-        "completedAt": "2026-12-28T17:48:48+00:00",
+        "status": "partial",
+        "startedAt": "2026-12-29T01:53:21+00:00",
+        "completedAt": "2026-12-29T02:28:26+00:00",
         "services": [
           "I0490"
         ],
-        "failedServices": [],
+        "failedServices": [
+          "I0490"
+        ],
         "bulkFallbackServices": [],
         "error": null,
-        "runId": "52350592349",
-        "runUrl": "https://github.com/softm/foodhannun/actions/runs/52350592349",
+        "runId": "52428403429",
+        "runUrl": "https://github.com/softm/foodhannun/actions/runs/52428403429",
         "lastSuccessAt": "2026-12-28T17:48:48+00:00"
       },
       "daily": {
