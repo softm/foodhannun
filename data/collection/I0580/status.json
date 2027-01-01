@@ -2,9 +2,9 @@
   "id": "I0580",
   "name": "HACCP 적용업소 지정 현황",
   "status": "complete",
-  "count": 26254,
+  "count": 26296,
   "sourceUrl": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0580",
-  "attemptedAt": "2026-12-29T02:44:13+00:00",
+  "attemptedAt": "2027-01-01T00:02:37+00:00",
   "sourceFields": [
     "ASGN_CANCL_DT",
     "BSSH_NM",
@@ -20,41 +20,38 @@
     "PRSDNT_NM",
     "SITE_ADDR"
   ],
-  "sourceTotal": 26254,
-  "apiTotal": 26263,
+  "sourceTotal": 26296,
+  "apiTotal": 26314,
   "bulkContentType": "application/gzip",
-  "sourceLastModified": "Mon, 28 Dec 2026 15:17:19 GMT",
-  "bulkBytes": 877393,
-  "originalSha256": "b049c151cd2cccff0c99c76a7c7f1abd4006b09038ac8275b1cb309e0407f3c2",
+  "sourceLastModified": "Thu, 31 Dec 2026 15:18:18 GMT",
+  "bulkBytes": 878683,
+  "originalSha256": "b204ffd5a3e82ab8d371cee31ca6ebab456790ff7e9d8079f38da1fcda4aa317",
   "originalFile": "source-original.gz",
-  "bulkPrefixHex": "1f8b0800000000000000e4bd6d6f5b59",
+  "bulkPrefixHex": "1f8b0800000000000000dcbddd6f1b59",
   "method": "official-bulk-file",
-  "countNote": "공식 전체파일 26,254행 / 실시간 API 26,263건으로 건수가 다릅니다. 전체파일 기준 수집.",
+  "countNote": "공식 전체파일 26,296행 / 실시간 API 26,314건으로 건수가 다릅니다. 전체파일 기준 수집.",
   "countBasis": "official-file-row-count",
-  "fetchedAt": "2026-12-29T02:44:33+00:00",
-  "uniqueRecords": 26254,
+  "fetchedAt": "2027-01-01T00:02:57+00:00",
+  "uniqueRecords": 26296,
   "chunks": [
     {
       "path": "records-0000.jsonl.gz",
       "count": 10000,
-      "bytes": 377488,
-      "sha256": "6f97321b0401ec908db1b3a1c27a923a62be62a06cf277ed24e8c7fe51fa568e"
+      "bytes": 377651,
+      "sha256": "4db92555254babd18a322924be00f935b6b83f53c4ccf411551ee85ab24f79d0"
     },
     {
       "path": "records-0001.jsonl.gz",
       "count": 10000,
-      "bytes": 397470,
-      "sha256": "6ed28a99e7f307885dc410ee823f31038c42ff764a17a2d90ef0fe192bc8b0da"
+      "bytes": 397338,
+      "sha256": "5f9ea404e546715e96d6dc5c1f3f3357d5f3b4802ea1df483e8b0052d702da51"
     },
     {
       "path": "records-0002.jsonl.gz",
-      "count": 6254,
-      "bytes": 250928,
-      "sha256": "771a9bad3d6cca6f1d5792da05337befb834d51bf47aaa1372d1258004ab4d3f"
+      "count": 6296,
+      "bytes": 252579,
+      "sha256": "d9fcd35145082d518c17a23477ba7a7dc97d91ffb4468b71d170fae694bee739"
     }
   ],
-  "bytes": 1025886,
-  "lastAttemptAt": "2026-12-31T01:11:55+00:00",
-  "lastAttemptStatus": "failed",
-  "lastAttemptReason": "공식 API 연결 실패 또는 응답 시간 초과"
+  "bytes": 1027568
 }
